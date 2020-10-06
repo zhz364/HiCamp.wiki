@@ -1,4 +1,4 @@
-## users
+## `users`
 | column name 	|  data type 	|        details        	|
 |-------------	|------------	|:---------------------:	|
 | id            | integer    	| not null, primary key  	|
@@ -15,7 +15,7 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
-## spots
+## `spots`
 | column name 	|  data type 	|        details        	|
 |-------------	|------------	|:---------------------:	|
 | id          	| integer    	| not null, primary key 	|
@@ -33,7 +33,7 @@
 * index on `price`, price per night  
 * index on `type`, type of the spot (will only be either camping, glamping, or RV_sites)
 
-## bookings
+## `bookings`
 | column name     	|  data type 	|        details        	|
 |-----------------	|------------	|:---------------------:	|
 | id              	| integer    	| not null, primary key 	|
@@ -48,7 +48,7 @@
 * `user_id` references users, index on `user_id`
 * `spot_id` references spots, index on `spot_id`
 
-## reviews
+## `reviews`
 | column name 	|  data type 	|        details        	|
 |-------------	|------------	|:---------------------:	|
 | id          	| integer    	| not null, primary key 	|
