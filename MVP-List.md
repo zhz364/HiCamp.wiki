@@ -1,4 +1,4 @@
-HiCamp is a cool website
+HiCamp is a cool website for people who like camping and explore the new spot before anyone else 
 ###  1. Hosting on Heroku
 
 ###  2. New account creation, login, and guest/demo login
