@@ -1,12 +1,5 @@
--[MVP List](https://github.com/zhz364/HiCamp/wiki/MVP-List)
--[Schema](https://github.com/zhz364/HiCamp/wiki/Schema)
-Links
------
+- [MVP List][1]
+- [Schema]][2]
 
-- [RStudio Devtools][1]
-- [testthat][2]
-- [More unit test examples][3]
-
-[1]: https://stackoverflow.com/users/214446/mb21
-[2]: https://github.com/hadley/testthat
-[3]: http://r-pkgs.had.co.nz/tests.html
+[1]: https://github.com/zhz364/HiCamp/wiki/MVP-List
+[2]: https://github.com/zhz364/HiCamp/wiki/Schema
