@@ -25,7 +25,7 @@
                  name: "Galaxy",
                  price: 0,
                  address: "The north pole",
-                 type： "Glamping",
+                 type："Glamping",
                  imageUrl: "https://www.uvm.edu/uvmnews/news/north-pole-was-here",
                  description: "Be nice to Polar bears",
                  longitude: 90.0000,
