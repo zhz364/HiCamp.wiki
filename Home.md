@@ -10,4 +10,4 @@ Welcome to the HiCamp wiki!
 [2]: https://github.com/zhz364/HiCamp/wiki/Schema
 [3]: https://github.com/zhz364/HiCamp/wiki/Sample-Sate
 [4]: https://github.com/zhz364/HiCamp/wiki/Backend-Routes
-[5]
+[5]: https://github.com/zhz364/HiCamp/wiki/Frontend-Routes
