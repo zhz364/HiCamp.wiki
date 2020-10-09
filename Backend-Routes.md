@@ -19,6 +19,5 @@
 * `POST /api/users/:id/bookings` - creates a booking by a user
 * `DELETE /api/user/:id/bookings/:id` -delete a booking bu a user
 ## reviews
-* `GET /api/users/:id/reviews` - returns all reviews under a user
 * `GET /api/users/:id/reviews/:id` - returns a review by id of a user
 * `POST /api/users/:id/reviews` - creates a review by a user
