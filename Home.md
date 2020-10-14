@@ -12,4 +12,4 @@ Welcome to the HiCamp wiki!
 [3]: https://github.com/zhz364/HiCamp/wiki/Sample-Sate
 [4]: https://github.com/zhz364/HiCamp/wiki/Backend-Routes
 [5]: https://github.com/zhz364/HiCamp/wiki/Frontend-Routes
-[6]: https://dashboard.heroku.com/apps/hicamp-zz
+[6]: https://hicamp-zz.herokuapp.com/#/
