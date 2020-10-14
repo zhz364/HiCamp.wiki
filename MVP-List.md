@@ -1,7 +1,7 @@
 HiCamp is a cool website for people who like camping and exploring a new spot before anyone else 
-###  1. Hosting on Heroku
+###  1. Hosting on Heroku (1 Day 10/13/2020)
 
-###  2. New account creation, login, and guest/demo login
+###  2. New account creation, login, and guest/demo login (2 Days 10/12/2020 - 10/13/2020)
 * Users can sign up, login, or log out
 * User can use a demo login to try the site
 * Users can't use certain features without logging in (making a book & reviews)
