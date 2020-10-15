@@ -19,7 +19,8 @@
 | column name 	|  data type 	|        details        	|
 |-------------	|------------	|:---------------------:	|
 | id          	| integer    	| not null, primary key 	|
-| name        	| string     	| not null, unique      	|
+| title        	| string     	| not null, unique      	|
+| host_id       | integer    	| not null, indexed      	|
 | price       	| integer    	| not null, indexed             |
 | address     	| text       	| not null              	|
 | type        	| string     	| not null, indexed       	|
