@@ -1,5 +1,5 @@
 Welcome to the HiCamp wiki!
- [HiCamp live Demo][6]
+  [HiCamp live Demo][6]
 - [MVP List][1]
 - [Schema][2]
 - [Sample State][3]
