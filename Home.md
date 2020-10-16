@@ -5,7 +5,7 @@ Welcome to the HiCamp wiki!
 - [Sample State][3]
 - [Backend Routes][4]
 - [Frontend Routes][5]
-- [Heroku][6]
+[HiCamp live Demo][6]
 
 [1]: https://github.com/zhz364/HiCamp/wiki/MVP-List
 [2]: https://github.com/zhz364/HiCamp/wiki/Schema
