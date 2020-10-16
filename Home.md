@@ -1,4 +1,4 @@
-Welcome to the HiCamp wiki!
+Welcome to the HiCamp wiki!  
   [HiCamp live Demo][6]
 - [MVP List][1]
 - [Schema][2]
